@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+        h1{
+            text-align:center;
+            color: rgb(102, 52, 152);
+            font-style: italic;
+             text-shadow: 4px -4px 3px  rgb(17, 17, 17);
+        }
+        p{
+            text-align: center;
+            color:rgb(115, 19, 128);
+            font-style: italic;
+            font-size: 20px;
+            transition: color 0.5s;
+        }
+        p:hover{
+            color: blanchedalmond;
+        }
+        .myp{
+   
+         width:600px;
+         position:absolute;
+         top:200px;
+         left:600px;
+        }
+        body{
+            background:linear-gradient(rgb(38, 37, 38), rgb(36, 7, 63));
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+         .video-box {
+        position:absolute;
+        left:10px;
+       
+        top:320px;
+        overflow: hidden;
+        box-shadow: 0px 0px 5px black;
+        border-radius: 30px;
+        width:400px;
+        }
+        .video-box video{
+            display:block;
+           width:100%;
+           height:100%;
+        }
+       .audio{
+        position: absolute;
+        top: 560px;
+        left: 60px;
+    
+       }
+       .navclass{
+        text-decoration: none;
+        background-color: black;
+        color: azure;
+        padding:7px;
+        font-size: 20px;
+        border-radius: 5px;
+        transition: background-color 0.25s;
+       }
+       .navclass:hover{
+        background-color: rgb(162, 43, 226);
+       }
+       .navcontainer{
+       position: absolute;
+        top:20px;
+        left:570px;
+       }
+       img{
+        position: absolute;
+        width:300px;
+        height:270px;
+        left:55px;
+        top:30px;
+        border-radius: 23px;
+       }
+    </style>
+</head>
+<body>
+    <div class="navcontainer">
+    <nav>
+        <a href="Index.html" id="home" class="navclass">Home</a>
+        <a href="About.html" id="about" class="navclass">About</a>
+        <a href="Contact.html" id="contact" class="navclass">Contact</a>
+    </nav>
+    </div>
+    <br>
+      <h1>About me:</h1>
+      <br>
+    <img src="7935ea54-8304-44f5-a0ec-e55fd68ca237.jpg">
+      <div class="myp">
+      <p><strong>
+        On my about page i paste the nav element from index.html and also the div element, attribute and their value of each attribute in inside of 
+        body and also the style to have a same design but i change the color and and their position, next is i use h1 element to put a text 
+        after it i use br element to have a space between of 2 element, next is img element is use this to put an image with a src attribute,
+        next is p element i use this to put desciption, i also cover it with div element and inside of p element i use strong element to bold the text,
+        next is video element i also cover it with div element to edit i also add title attribute inside of open tag element to know what is the title of my video,
+        next is i use br element after this is use audio element with a src attribute and controsls i also cover it with div element. In internal css 
+        copy the style from index.html and paste it in inside of the head of html and change color.
+        </strong></p>
+        </div>
+          <div class="video-box">
+       <video src="c2629b5c-625e-44cf-958c-07323e3bd6e2.mp4" controls title="SCP Gallionic" ></video>
+       </div>
+       <br>
+     <div class="audio">
+      <audio  src="4dc7ad4e-06ef-4988-9689-7678ee8752ce.mp3" controls></audio>
+      </div>
+
+    </body>
+</html>

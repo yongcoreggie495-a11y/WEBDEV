@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title> 
+    <style>
+         h1{
+            text-align:center;
+            color: rgb(152, 52, 52);
+            font-style: italic;
+            text-shadow: 4px -4px 3px  rgb(17, 17, 17);
+        }
+        p:hover{
+            color: blanchedalmond;
+        }
+        body{
+            background:linear-gradient(rgb(38, 37, 37), rgb(63, 7, 7));
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        .video-box {
+        position:absolute;
+        left:100px;
+        top:135px;
+        overflow: hidden;
+        box-shadow: 0px 0px 5px black;
+        border-radius: 30px;
+        width:275px;
+        height:490px;
+       
+        }
+        .video-box video{
+            display:block;
+           width:100%;
+           height:100%;
+        }
+       .audio{
+        position: absolute;
+        top: 70px;
+        left: 86px;
+       }
+       .navclass{
+        text-decoration: none;
+        background-color: black;
+        color: azure;
+        padding:7px;
+        font-size: 20px;
+        border-radius: 5px;
+        transition: background-color 0.25s;
+      
+       }
+       .navclass:hover{
+        background-color: rgb(228, 12, 12);
+       }
+       .navcontainer{
+       position: absolute;
+        top:20px;
+        left:570px;
+       }
+       #fb{
+        color:  rgb(152, 52, 52);
+        text-decoration: none;
+        transition: color 0.25s;
+       }
+       #fb:hover{
+        color:rgb(241, 9, 9);
+       }
+       h2{
+        text-align: center;
+       }
+       #mydes{
+        color:rgb(163, 15, 15);
+        position: absolute;
+        left:500px;
+        right:100px;
+        top:250px;
+        font-size: 20px;
+        transition: color 0.25s;
+       }
+       #mydes:hover{
+        color:red;
+       }
+       
+    </style>
+</head>
+<body>
+     <div class="navcontainer">
+    <nav>
+        <a href="Index.html" id="home" class="navclass">Home</a>
+        <a href="About.html" id="about" class="navclass">About</a>
+        <a href="Contact.html" id="contact" class="navclass">Contact</a>
+    </nav>
+    </div>
+    <br>
+  <h1>My Contact:</h1>
+  <h2>FB Name: <a href="https://www.facebook.com/profile.php?id=61582138980668" id="fb">Reggie Yongco</a></h2>
+   <div class="video-box">
+  <video src="bcb0d7bb-fdfc-4998-a160-23552657bd77.mp4" controls title="life of an it student"></video>
+   </div>
+       <div class="audio">
+ <audio src="772a134b-c1ea-4ebf-98fa-9efec6fcac8a (1).mp3" controls></audio>
+ </div>
+ <p id="mydes"><strong>
+    On my contact i also paste the nav element from index.html and paste it in inside of the body of html, next is i use br element 
+    to have a space and put a h1 and h2 element to put a text, in inside of h2 element i put an anchor tag to hyperlink my name,
+    next is video element i also cover it a div element to edit and inside of open tag video i use src, controls and title attribute,
+    next is audio element and cover with div element, next is i use p elemen to put a description of this page and inside of open tag element
+    i put a id attribute to edit the content and also put a strong element in inside of p element to bold the text.
+ </strong></p>
+</body>
+</html>

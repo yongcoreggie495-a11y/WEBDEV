@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+     body{
+            background:linear-gradient(rgb(37, 38, 38), rgb(9, 19, 107));
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+     }
+       .navclass{
+        text-decoration: none;
+        background-color: black;
+        color: azure;
+        padding:7px;
+        font-size: 20px;
+        border-radius:5px;
+        transition: background-color 0.25s;
+       }
+       .navclass:hover{
+        background-color: rgb(37, 130, 237);
+       }
+       .navcontainer{
+        position: absolute;
+        top:20px;
+        left:570px;
+       }
+       .audio{
+        position: absolute;
+        top: 570px;
+        left: 64px;
+       }
+        h1{
+            text-align:center;
+            color: rgb(52, 109, 152);
+            font-style: italic;
+             text-shadow: 4px -4px 3px  rgb(17, 17, 17);
+        }
+        img{
+            height:200px;
+            width:205px;
+            border-radius: 110px;
+            position: absolute;
+            bottom: 350px;
+            left:110px;
+            box-shadow:4px -3px 5px  rgb(17, 17, 17) ;
+        }
+       
+        p{
+          transition: color 0.25s;
+          font-size: 20px;
+          position: absolute;
+          top:220px;
+          left:500px;
+        }
+        p:hover{
+            color:aqua;
+        }
+         .video-box {
+        position:absolute;
+        left:20px;
+        top:320px;
+        overflow: hidden;
+        box-shadow: 0px 0px 5px black;
+        border-radius: 30px;
+        width:400px;
+        }
+        .video-box video{
+            display:block;
+           width:100%;
+           height:100%;
+        }
+    </style>
+</head>
+<body>
+     <div class="navcontainer">
+    <nav>
+        <a href="Index.html" id="home" class="navclass">Home</a>
+        <a href="About.html" id="about" class="navclass">About</a>
+        <a href="Contact.html" id="contact" class="navclass">Contact</a>
+    </nav>
+    </div>
+   <br>
+   <h1>Welcome to homepage!</h1>
+  
+  <div class="video-box">
+   <video src="ETHANNE LEOMAR P. CASQUEJO REGGIE P. YONGCO (1).mp4" height="500" width="800" controls></video>
+   </div>
+       <div class="audio">
+    <audio src="7451ff27-7717-45b0-9800-2dbcf0cc8f5e.mp3" controls></audio>
+    </div>
+    <img src="051cde77-fa11-4ecd-9815-36f86fffd6ad.jpg">
+
+      <p id="name"><strong>On my home page i use nav element to connect to other file, each of them has a href attribute to put the file name
+          so when i click the text it goes to other file, i also use div element, class and id attribute to group and to edit the content, next is i use 
+          video element with a height, width, controls, src attribute, and i cover it with div element to edit it, next is audio same as video 
+          i also cover it with div attribute, each of open tag div has a class attribute and in an open tag audio i use src and controls attribute, next is 
+          image, i use img element to put an image on my home page with a src attribute, each src attribute has a file name same as the video. 
+          In css i use internal css i type inside of head the style element to edit the content, i type here the element and the value of class
+           and id attribute to edit, before i type the value, i type a dot first to know it is from class attribute and for the id i use a # before
+            to type the value of id, after i type element i use curly braces to type the properties of css in inside the. Properties use to edit the 
+            content.
+      </strong></p>
+</body>
+</html>
